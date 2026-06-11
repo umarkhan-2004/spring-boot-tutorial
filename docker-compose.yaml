@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  database:
+    image: postgres:latest
+    container_name: postgres-spring-boot
+    environment:
+      - POSTGRES_USER=amigoscode
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=amigos
+    ports:
+      - "5332:5432"
+    restart: always
